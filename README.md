@@ -78,3 +78,13 @@ responde muro de login a peticiones anónimas, sobre todo en publicaciones de
 perfiles y grupos. Este companion lee lo que la página pública expone y
 declara no leído lo demás; no es base para vender un servicio ni para
 recolección sistemática. Autor: **Lucas Mateo Tabares Franco**. Licencia MIT.
+
+## Crédito
+
+Gracias a **Jonnyhlkw**, creador de
+[muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) (licencia MIT),
+por la idea y el patrón que inspiraron este companion. Este repo es
+código propio de la casa (MIT); en la revisión semanal, las mejoras
+aplicables de muse-xkit y de `muse-xkit-companion` se portan aquí
+adaptadas y con prueba, y las fricciones verdaderas en muse-xkit
+vuelven como pull request de retribución sin insistir.
