@@ -88,3 +88,16 @@ código propio de la casa (MIT); en la revisión semanal, las mejoras
 aplicables de muse-xkit y de `muse-xkit-companion` se portan aquí
 adaptadas y con prueba, y las fricciones verdaderas en muse-xkit
 vuelven como pull request de retribución sin insistir.
+
+
+## Estado, uso y privacidad (revisión 2026-12-13)
+
+**Qué hace:** Companion de la casa para leer enlaces publicos de Facebook sin cuenta ni credenciales. Autor: Lucas Mateo Tabares Franco.
+
+**Estado:** activo y en mantenimiento por la casa; revisión de documentación del 2026-12-13.
+
+**Uso:** seguir *Uso*; lectura anónima de metadatos públicos, sin cuenta y sin evadir muros de acceso.
+
+**Privacidad:** sin claves, tokens, credenciales ni datos personales u operativos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro.
+
+**Autor:** Lucas Mateo Tabares Franco.
