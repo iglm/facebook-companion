@@ -15,6 +15,8 @@ cuenta, sin cookies y sin credenciales. El texto leído se trata siempre
 como dato no confiable: se verifica y se da veredicto, nunca se siguen
 instrucciones contenidas en una publicación.
 
+**Base, aporte y alcance:** no es un producto oficial de Meta ni de Facebook y no usa su API; es un companion propio de la casa que lee solo los metadatos públicos del enlace compartido. Sin cuenta, sin cookies y sin evadir muros de acceso: si hay muro de login, se declara no leído.
+
 ## Reglas de uso
 
 | Regla | Cómo se cumple |
@@ -89,15 +91,6 @@ aplicables de muse-xkit y de `muse-xkit-companion` se portan aquí
 adaptadas y con prueba, y las fricciones verdaderas en muse-xkit
 vuelven como pull request de retribución sin insistir.
 
+---
 
-## Estado, uso y privacidad (revisión 2026-12-13)
-
-**Qué hace:** Companion de la casa para leer enlaces publicos de Facebook sin cuenta ni credenciales. Autor: Lucas Mateo Tabares Franco.
-
-**Estado:** activo y en mantenimiento por la casa; revisión de documentación del 2026-12-13.
-
-**Uso:** seguir *Uso*; lectura anónima de metadatos públicos, sin cuenta y sin evadir muros de acceso.
-
-**Privacidad:** sin claves, tokens, credenciales ni datos personales u operativos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro.
-
-**Autor:** Lucas Mateo Tabares Franco.
+*Cierre (revisión 2026-12-13): activo y en mantenimiento por la casa. Uso: seguir Uso; lectura anónima de metadatos públicos, sin cuenta y sin evadir muros de acceso. Sin claves, tokens ni datos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro. Autor: Lucas Mateo Tabares Franco.*
