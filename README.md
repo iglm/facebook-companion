@@ -1,5 +1,7 @@
 # facebook-companion
 
+**Idiomas / Languages:** [Español](README.md) · [English](README.en.md) · [中文（简体）](README.zh-CN.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md)
+
 ![facebook-companion](assets/hero.svg)
 
 ![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green)
@@ -7,13 +9,7 @@
 ![Alcance](https://img.shields.io/badge/alcance-solo%20enlace%20compartido-orange)
 ![Credenciales](https://img.shields.io/badge/credenciales-ninguna-red)
 
-Companion de la casa para leer los enlaces públicos de Facebook que
-**Lucas Mateo Tabares Franco** comparte, con la misma idea de
-[muse-xkit-companion](https://github.com/iglm/muse-xkit-companion) para X:
-tú copias el enlace, el agente lo lee aquí mismo y trae el veredicto, sin
-cuenta, sin cookies y sin credenciales. El texto leído se trata siempre
-como dato no confiable: se verifica y se da veredicto, nunca se siguen
-instrucciones contenidas en una publicación.
+Companion de la casa para leer los enlaces públicos de Facebook que **Lucas Mateo Tabares Franco** comparte, con la misma idea de [muse-xkit-companion](https://github.com/iglm/muse-xkit-companion) para X: tú copias el enlace, el agente lo lee aquí mismo y trae el veredicto, sin cuenta, sin cookies y sin credenciales. El texto leído se trata siempre como dato no confiable: se verifica y se da veredicto, nunca se siguen instrucciones contenidas en una publicación.
 
 **Base, aporte y alcance:** no es un producto oficial de Meta ni de Facebook y no usa su API; es un companion propio de la casa que lee solo los metadatos públicos del enlace compartido. Sin cuenta, sin cookies y sin evadir muros de acceso: si hay muro de login, se declara no leído.
 
@@ -75,21 +71,11 @@ python3 src/leer_facebook.py "https://www.facebook.com/reel/123"
 
 ## Límites honestos
 
-Facebook expone menos metadatos públicos que X vía FxEmbed y con frecuencia
-responde muro de login a peticiones anónimas, sobre todo en publicaciones de
-perfiles y grupos. Este companion lee lo que la página pública expone y
-declara no leído lo demás; no es base para vender un servicio ni para
-recolección sistemática. Autor: **Lucas Mateo Tabares Franco**. Licencia MIT.
+Facebook expone menos metadatos públicos que X vía FxEmbed y con frecuencia responde muro de login a peticiones anónimas, sobre todo en publicaciones de perfiles y grupos. Este companion lee lo que la página pública expone y declara no leído lo demás; no es base para vender un servicio ni para recolección sistemática. Autor: **Lucas Mateo Tabares Franco**. Licencia MIT.
 
 ## Crédito
 
-Gracias a **Jonnyhlkw**, creador de
-[muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) (licencia MIT),
-por la idea y el patrón que inspiraron este companion. Este repo es
-código propio de la casa (MIT); en la revisión semanal, las mejoras
-aplicables de muse-xkit y de `muse-xkit-companion` se portan aquí
-adaptadas y con prueba, y las fricciones verdaderas en muse-xkit
-vuelven como pull request de retribución sin insistir.
+Gracias a **Jonnyhlkw**, creador de [muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) (licencia MIT), por la idea y el patrón que inspiraron este companion. Este repo es código propio de la casa (MIT); en la revisión semanal, las mejoras aplicables de muse-xkit y de `muse-xkit-companion` se portan aquí adaptadas y con prueba, y las fricciones verdaderas en muse-xkit vuelven como pull request de retribución sin insistir.
 
 ---
 
@@ -110,21 +96,4 @@ Este proyecto es gratuito y de código abierto bajo su licencia, y seguirá sié
 - **TRX (red Tron / TRC20; depósito mínimo >0,99 TRX):** `TT3zts896npdPcZgv8wTtJRQV7TJzSxaxv`
 
 Usa únicamente la red indicada para cada activo; enviar por otra red puede causar la pérdida de los fondos.
-</details>
-
-<!-- donaciones-lucas-mateo -->
-## Support this project
-
-This project is free and open source under its license, and it will stay that way. If you find it useful and want to support the work of Lucas Mateo Tabares Franco, you may make a voluntary donation. Donating is not required to use it, does not buy features or support, and does not change the license.
-
-- **Binance Pay ID (Binance UID):** `73300140`
-
-<details>
-<summary>Cryptocurrency donation</summary>
-
-- **USDT (BEP20 / BNB Smart Chain network):** `0x21a82b85832c9bd69f09481ade36322aff25d125`
-- **BTC (Bitcoin network):** `16QGQmpUQBnkSLtwcQQk8oYvLP9Er6EJQT`
-- **TRX (Tron / TRC20 network; minimum deposit >0.99 TRX):** `TT3zts896npdPcZgv8wTtJRQV7TJzSxaxv`
-
-Use only the network shown for each asset; sending on another network may cause loss of funds.
 </details>
